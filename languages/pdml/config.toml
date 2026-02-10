@@ -1,0 +1,11 @@
+name = "PDML"
+grammar = "pdml"
+path_suffixes = ["pdml", "pml"]
+line_comments = ["^// "]
+brackets = [
+    { start = "[", end = "]", close = true, newline = true }
+    # { start = "\"", end = "\"", close = true, newline = false, not_in = ["string"] },
+]
+
+# tab_size = 4
+# block_comment = { start = "/*", prefix="", end = "*/", tab_size = 4 }

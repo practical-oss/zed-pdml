@@ -1,0 +1,11 @@
+id = "pdml"
+name = "PDML"
+description = "PDML support"
+version = "0.9.0"
+schema_version = 1
+authors = ["Christian Neumanns <chris314.ps@gmail.com>"]
+repository = "https://github.com/practical-oss/zed-pdml"
+
+[grammars.pdml]
+repository = "https://github.com/practical-oss/tree-sitter-pdml"
+rev = "b014cbd2fd57852c7bdf2ef8b655bb4def2eee0a"
