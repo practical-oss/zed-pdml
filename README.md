@@ -4,7 +4,7 @@ This extension adds [PDML](https://pdml-lang.dev/) support for the [Zed](https:/
 
 ## Installation
 
-Installation via Zed's extension manager isn't yet supported.
+Installation via the Zed extension manager isn't yet supported.
 
 To install this extension in Zed proceed as follows:
 
@@ -14,9 +14,11 @@ To install this extension in Zed proceed as follows:
     cd zed-pdml
     git clone https://github.com/practical-oss/zed-pdml.git
     ```
-- In the Zed menu, go to `Zed/Extensions`.
+- In Zed, go to `Zed/Extensions`.
 - Click on `Install Dev Extension`.
 - Select the directory into which you copied this repository.
+
+Note: If you want to see the Zed log messages, execute `zed: open log`.
 
 ## Links
 

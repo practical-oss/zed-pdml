@@ -1,7 +1,7 @@
 id = "pdml"
 name = "PDML"
 description = "PDML support"
-version = "0.9.0"
+version = "0.1.0"
 schema_version = 1
 authors = ["Christian Neumanns <chris314.ps@gmail.com>"]
 repository = "https://github.com/practical-oss/zed-pdml"
